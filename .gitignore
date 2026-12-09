@@ -1,0 +1,14 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+# The exercise brief is confidential ("please don't share this brief")
+BRIEF.md
+SUBMISSION.md
+RECORDING_SCRIPT.md
+submission/
+# Working log; the final field notes are in the submission doc
+FIELD_NOTES.md
