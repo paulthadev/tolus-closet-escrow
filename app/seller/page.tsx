@@ -1,4 +1,4 @@
-import { listAllOrders, storeKind } from "@/lib/store";
+import { listAllOrders } from "@/lib/store";
 import { naira } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
@@ -21,7 +21,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<{
   return (
     <main>
       <h1>Tolu&apos;s Closet – orders</h1>
-      <p>Held in escrow: <b>{naira(held)}</b> · Released to you: <b>{naira(released)}</b> <span style={{ color: "#888", fontSize: 12 }}>(store: {storeKind}, test mode)</span></p>
+      <p>Held in escrow: <b>{naira(held)}</b> · Released to you: <b>{naira(released)}</b> <span style={{ color: "#888", fontSize: 12 }}>(test mode)</span></p>
       {msg && <p style={{ background: "#eef6ee", padding: 8 }}>{msg}</p>}
       {orders.length === 0 && <p>No orders yet.</p>}
       {orders.map((o) => (
